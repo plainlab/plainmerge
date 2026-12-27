@@ -37,6 +37,10 @@ Everything happens on your computer. Your files are never uploaded.
 - macOS, Windows and Linux
 - Works offline
 
+## Demo
+
+![Demo](./.erb/assets/demo.png)
+
 ## Download
 
 https://github.com/plainlab/plainmerge/releases/latest
